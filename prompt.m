@@ -1,0 +1,1 @@
+I need a register form,which will have fields for name,email,password,slot selection(drodown),and payment method(dropdown). After that there will be submit and reset buttons.
